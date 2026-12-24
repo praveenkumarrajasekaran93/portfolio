@@ -18,7 +18,7 @@
     'use strict';
 
     // ---- Shared palette (kept readable on white paper) ---------
-    const ACCENT = '#7c3aed';   // headings / rules  (site --accent-1)
+    const ACCENT = '#47700a';   // headings / rules  (site --accent-dark)
     const INK = '#1a2332';      // body text
     const MUTED = '#5b6472';    // dates, meta
     const RULE = '#d8dce4';     // hairlines
@@ -188,7 +188,7 @@
         const sidebar = [];
         sidebar.push({ text: 'CONTACT', style: 'h2side' });
         contact.forEach((c) => sidebar.push({ text: c, color: '#e6e9f0', fontSize: 9, margin: [0, 0, 0, 2] }));
-        links.forEach((u) => sidebar.push({ text: shortUrl(u), link: u, color: '#8fd7ff', fontSize: 9, margin: [0, 0, 0, 2] }));
+        links.forEach((u) => sidebar.push({ text: shortUrl(u), link: u, color: '#9bd63a', fontSize: 9, margin: [0, 0, 0, 2] }));
 
         if ((d.skillGroups || []).length) {
             sidebar.push({ text: 'SKILLS', style: 'h2side', margin: [0, 12, 0, 4] });
@@ -241,7 +241,7 @@
                 table: {
                     widths: [175, '*'],
                     body: [[
-                        { stack: sidebar, fillColor: '#141a2e', margin: [18, 26, 16, 26] },
+                        { stack: sidebar, fillColor: '#0f1720', margin: [18, 26, 16, 26] },
                         { stack: main, margin: [22, 26, 26, 26] }
                     ]]
                 },
@@ -282,7 +282,10 @@
         }
         if ((d.projects || []).length) {
             content.push(heading('Projects'));
-            content.push.apply(content, projectBlocks(d, { compact: true }));
+            content.push({
+                ul: d.projects.map((p) => ({ text: [{ text: p.name, bold: true }, p.techInline ? { text: '  —  ' + p.techInline, color: MUTED } : ''] })),
+                markerColor: ACCENT, fontSize: 8.5
+            });
         }
         const twoCol = [];
         if ((d.certifications || []).length) twoCol.push({ width: '*', stack: [heading('Certifications')].concat(certLines(d)) });
@@ -305,7 +308,7 @@
             nameSm: { fontSize: 17, bold: true, color: INK },
             title: { fontSize: 12 },
             h2: { fontSize: compact ? 10 : 11, bold: true, color: ACCENT, margin: [0, compact ? 6 : 10, 0, compact ? 2 : 4] },
-            h2side: { fontSize: 10, bold: true, color: '#8fd7ff', margin: [0, 0, 0, 4] }
+            h2side: { fontSize: 10, bold: true, color: '#9bd63a', margin: [0, 0, 0, 4] }
         };
     }
 

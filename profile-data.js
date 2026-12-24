@@ -17,19 +17,19 @@ const PROFILE_DATA = {
     // ---- Identity -------------------------------------------------
     identity: {
         fullName: 'Praveen Kumar Rajasekaran',
-        title: 'DevOps Cloud Engineer',
+        title: 'AI Infrastructure & Operations Engineer | Cloud / DevOps Engineer',
+        // The two roles, shown separately in the website hero.
+        headline: ['AI Infrastructure & Operations Engineer', 'Cloud / DevOps Engineer'],
         yearsExperience: 9,
         availability: 'Open to opportunities',
         // Short professional summary — used at the top of resumes.
-        summary: 'DevOps Cloud Engineer with 9 years of experience building resilient, ' +
-            'scalable multi-cloud infrastructure — 6 years as a Senior System Administrator and ' +
-            '3+ years in DevOps. Specialised in CI/CD automation, containerisation, cloud security, ' +
-            'and cost optimisation, with a track record of leading teams and acting as security SPOC.',
+        summary: 'AI Infrastructure & Operations and Cloud / DevOps Engineer with 9 years of experience building ' +
+            'resilient multi-cloud and virtualised infrastructure. NVIDIA-Certified Associate in AI Infrastructure ' +
+            'and Operations (NCA-AIIO) and Cisco CCNA. Specialised in CI/CD automation, containerisation, ' +
+            'cloud security and cost optimisation, with a track record of leading teams and acting as security SPOC.',
         // Longer hero blurb shown on the website home section.
-        heroDescription: '9 years of engineering resilient infrastructure — 6 years as a Senior System Administrator, ' +
-            '3+ years deep in DevOps. I design scalable multi-cloud environments, automate CI/CD pipelines, ' +
-            'and harden application security. Passionate about building websites and leveraging AI tools ' +
-            'like Claude Code for code generation and optimization.'
+        heroDescription: 'I design, automate and secure the infrastructure that modern applications and AI workloads run on: ' +
+            'multi-cloud, containers, CI/CD, networking and operations, backed by 9 years in production environments.'
     },
 
     // ---- Contact --------------------------------------------------
@@ -44,60 +44,84 @@ const PROFILE_DATA = {
 
     // ---- About ----------------------------------------------------
     about: {
-        role: 'DevOps Cloud Engineer & Senior System Administrator',
+        role: 'Infrastructure engineer for cloud, DevOps and AI workloads',
         paragraphs: [
-            "I'm a dedicated technology professional with extensive experience in designing and deploying scalable multi-cloud " +
-            "environments. My expertise spans cloud infrastructure management, CI/CD pipeline automation, and ensuring application " +
-            "security through white-box, black-box, and grey-box testing methodologies.",
-            "Throughout my career, I've led cross-functional teams and served as the Single Point of Contact (SPOC) " +
-            "for security incidents. I'm passionate about implementing cloud architectures focused on high availability, auto-scaling, " +
-            "and resource management — always with an eye on cost optimization.",
-            "My journey includes managing large-scale infrastructure, database optimization and migration, and delivering " +
-            "cost-effective, secure, and highly available solutions. I'm committed to continuous improvement and mentoring " +
-            "teams to foster collaborative growth."
+            "I design and run scalable multi-cloud environments, automate CI/CD pipelines, and secure applications through " +
+            "white-box, black-box and grey-box testing. My path runs from network engineering to senior system administration " +
+            "to DevOps and cloud.",
+            "I have now added the NVIDIA-Certified Associate credential in AI Infrastructure and Operations, extending that " +
+            "foundation to GPU-accelerated computing: the hardware, networking, software stack and operations behind AI workloads.",
+            "I have led cross-functional teams, served as Single Point of Contact (SPOC) for security incidents, and enjoy " +
+            "mentoring. I also build websites and use AI tools such as Claude Code and GitHub Copilot in my daily work."
         ],
         highlights: [
-            '☁️ Multi-Cloud Architecture',
-            '🔐 Security SPOC',
-            '📋 ISO 27001',
-            '🤝 Team Leadership',
-            '🤖 AI-Assisted Development'
+            'Multi-Cloud Architecture',
+            'Security SPOC',
+            'ISO 27001',
+            'Team Leadership',
+            'AI-Assisted Development'
         ],
         awards: [
-            '🏆 ACE Performance of the Year 2025',
-            '💡 Brainiac Idean 2021'
+            'ACE Performance of the Year 2025',
+            'Brainiac Idean 2021'
         ]
     },
 
-    // ---- Core competency meters (website Skills > Core) -----------
-    skills: [
-        { name: 'CI/CD Pipeline Automation', level: 95, category: 'DevOps' },
-        { name: 'Cloud Infrastructure (AWS)', level: 90, category: 'Cloud' },
-        { name: 'Docker & Kubernetes', level: 88, category: 'DevOps' },
-        { name: 'Terraform', level: 85, category: 'Infrastructure' },
-        { name: 'Static & Dynamic Website Development', level: 92, category: 'Web Dev', highlight: true, icon: '💻' },
-        { name: 'AI Tools & Cloud Development (Claude Code, GitHub Copilot)', level: 94, category: 'AI', highlight: true, icon: '🤖✨' },
-        { name: 'Linux Administration', level: 92, category: 'System' },
-        { name: 'Load Balancing (NGINX/HAProxy)', level: 87, category: 'Infrastructure' },
-        { name: 'PostgreSQL', level: 82, category: 'Database' },
-        { name: 'Penetration Testing', level: 80, category: 'Security' },
-        { name: 'Jenkins', level: 88, category: 'DevOps' },
-        { name: 'Security Audits', level: 85, category: 'Security' },
-        { name: 'Monitoring (Nagios)', level: 84, category: 'System' },
-        { name: 'Bash & PowerShell', level: 86, category: 'Scripting' }
+    // ---- Headline figures (website hero strip) --------------------
+    stats: [
+        { value: '9+', label: 'Years in IT infrastructure' },
+        { value: '200+', label: 'Instances migrated' },
+        { value: '300+', label: 'Mailboxes migrated' },
+        { value: '2', label: 'Company awards' }
+    ],
+
+    // ---- Areas of expertise (website) -----------------------------
+    expertise: [
+        {
+            title: 'AI Infrastructure & Operations',
+            note: 'NVIDIA certified (NCA-AIIO)',
+            points: [
+                'GPU-accelerated computing and AI data centre fundamentals',
+                'NVIDIA hardware and software stack for training and inference',
+                'Networking and storage considerations for AI clusters',
+                'Monitoring, orchestration and virtualisation of GPU resources'
+            ]
+        },
+        {
+            title: 'Cloud & DevOps',
+            note: 'Since 2021',
+            points: [
+                'Scalable multi-cloud architecture with a focus on AWS',
+                'CI/CD automation with Jenkins, GitLab and Terraform',
+                'Docker and Kubernetes for auto-scaling workloads',
+                'Load balancing with NGINX and HAProxy, cost optimisation'
+            ]
+        },
+        {
+            title: 'Systems, Network & Security',
+            note: 'CCNA certified',
+            points: [
+                'Linux and Windows server administration',
+                'Proxmox, ESXi and vCenter virtualisation',
+                'Firewalls: SonicWall, FortiGate and pfSense',
+                'Penetration testing, security audits and Nagios monitoring'
+            ]
+        }
     ],
 
     // ---- Categorized tool matrix (website Skills > Full Stack) ----
     skillMatrix: [
-        { dir: '~/devops-tools', icon: '🚀', items: ['Jenkins', 'GitLab', 'Docker', 'Kubernetes', 'Terraform', 'SonarQube', 'Kafka', 'Git', 'Bugzilla'] },
-        { dir: '~/cloud-and-web', icon: '☁️', items: ['AWS', 'IIS', 'NGINX', 'Apache', '.NET', 'Microservices'] },
-        { dir: '~/security', icon: '🛡️', items: ['SonicWall', 'pfSense', 'FortiGate', 'Sequrite', 'Burp Suite', 'Nmap', 'Nessus', 'ISO 27001'] },
-        { dir: '~/monitoring', icon: '📡', items: ['Nagios Core', 'New Relic', 'Resource Monitoring'] },
-        { dir: '~/virtualization', icon: '🖥️', items: ['Proxmox', 'ESXi', 'vCenter', 'Clustering'] },
-        { dir: '~/servers-and-os', icon: '🐧', items: ['Windows Server', 'SUSE Linux', 'Ubuntu'] },
-        { dir: '~/databases', icon: '🗄️', items: ['Oracle', 'PostgreSQL', 'MSSQL'] },
-        { dir: '~/scripting', icon: '📜', items: ['Bash', 'PowerShell', 'Python'] },
-        { dir: '~/mail-and-bi', icon: '📬', items: ['HMail', 'O365', 'Roundcube', 'Power BI', 'Tableau'] }
+        { dir: '~/ai-infrastructure', items: ['GPU Computing', 'NVIDIA AI Enterprise', 'NGC', 'DGX Systems', 'DCGM', 'InfiniBand', 'vGPU / MIG', 'Slurm'] },
+        { dir: '~/devops-tools', items: ['Jenkins', 'GitLab', 'Docker', 'Kubernetes', 'Terraform', 'SonarQube', 'Kafka', 'Git', 'Bugzilla'] },
+        { dir: '~/cloud-and-web', items: ['AWS', 'IIS', 'NGINX', 'HAProxy', 'Apache', '.NET', 'Microservices'] },
+        { dir: '~/security', items: ['SonicWall', 'pfSense', 'FortiGate', 'Sequrite', 'Burp Suite', 'Nmap', 'Nessus', 'ISO 27001'] },
+        { dir: '~/monitoring', items: ['Nagios Core', 'New Relic', 'Resource Monitoring'] },
+        { dir: '~/virtualization', items: ['Proxmox', 'ESXi', 'vCenter', 'Clustering'] },
+        { dir: '~/servers-and-os', items: ['Windows Server', 'SUSE Linux', 'Ubuntu'] },
+        { dir: '~/databases', items: ['Oracle', 'PostgreSQL', 'MSSQL'] },
+        { dir: '~/scripting', items: ['Bash', 'PowerShell', 'Python'] },
+        { dir: '~/ai-assisted-dev', items: ['Claude Code', 'GitHub Copilot', 'Website Development'] },
+        { dir: '~/mail-and-bi', items: ['HMail', 'O365', 'Roundcube', 'Power BI', 'Tableau'] }
     ],
 
     // ---- Work experience -----------------------------------------
@@ -153,11 +177,14 @@ const PROFILE_DATA = {
     ],
 
     // ---- Certifications ------------------------------------------
+    //  badge     : image path; entries with a badge are featured
+    //  verifyUrl : your public Credly link (leave '' to hide the button)
     certifications: [
-        { name: 'CCNA', detail: 'Cisco Certified Network Associate', icon: '📜' },
-        { name: 'DevOps Training', detail: 'Tools and Automation Practices', icon: '⚙️' },
-        { name: 'Cybersecurity', detail: 'Fundamentals and Advanced Techniques', icon: '🛡️' },
-        { name: 'Penetration Testing', detail: 'Vulnerability Assessment and Exploitation', icon: '🎯' }
+        { name: 'NCA-AIIO', detail: 'NVIDIA-Certified Associate: AI Infrastructure and Operations', issuer: 'NVIDIA', badge: 'assets/badges/nca-aiio.png', verifyUrl: '' },
+        { name: 'CCNA', detail: 'Cisco Certified Network Associate', issuer: 'Cisco', badge: 'assets/badges/ccna.png', verifyUrl: '' },
+        { name: 'DevOps Training', detail: 'Tools and Automation Practices' },
+        { name: 'Cybersecurity', detail: 'Fundamentals and Advanced Techniques' },
+        { name: 'Penetration Testing', detail: 'Vulnerability Assessment and Exploitation' }
     ],
 
     // ---- Education -----------------------------------------------
@@ -175,7 +202,7 @@ const PROFILE_DATA = {
     contactIntro: {
         heading: "Let's Connect",
         text: "I'm always open to discussing new opportunities, collaborations, or simply connecting with fellow professionals " +
-            "in the DevOps and cloud engineering space."
+            "in AI infrastructure, cloud and DevOps."
     }
 };
 
