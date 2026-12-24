@@ -180,6 +180,11 @@ function renderHero() {
 
 function renderAbout() {
     const a = window.PROFILE_DATA.about;
+    const sp = window.PROFILE_DATA.specialty;
+    fill('#about .specialty',
+        '<p class="card-note">' + esc(sp.label) + '</p>' +
+        '<h3>' + esc(sp.title) + '</h3>' +
+        '<ul>' + list(sp.points, (p) => '<li><strong>' + esc(p.title) + '</strong>' + esc(p.text) + '</li>') + '</ul>');
     fill('#about .about-text',
         '<h3>' + esc(a.role) + '</h3>' +
         list(a.paragraphs, (p) => '<p>' + esc(p) + '</p>') +

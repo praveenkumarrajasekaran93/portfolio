@@ -23,12 +23,13 @@ const PROFILE_DATA = {
         yearsExperience: 11,
         availability: 'Open to opportunities',
         // Short professional summary — used at the top of resumes.
-        summary: 'AI Infrastructure & Operations and Cloud / DevOps Engineer with 11+ years of experience building ' +
+        summary: 'Specialist in cost-optimised, scalable infrastructure with no compromise on performance. AI Infrastructure & Operations and Cloud / DevOps Engineer with 11+ years of experience building ' +
             'resilient multi-cloud and virtualised infrastructure. NVIDIA-Certified Associate in AI Infrastructure ' +
             'and Operations (NCA-AIIO) and Cisco CCNA. Specialised in CI/CD automation, containerisation, ' +
-            'cloud security and cost optimisation, with a track record of leading teams and acting as security SPOC.',
+            'and cloud security, with a track record of leading teams and acting as security SPOC.',
         // Longer hero blurb shown on the website home section.
-        heroDescription: 'I design, automate and secure the infrastructure that modern applications and AI workloads run on: ' +
+        heroDescription: 'My core strength is cost-optimised, scalable infrastructure with no compromise on performance. ' +
+            'I design, automate and secure the infrastructure that modern applications and AI workloads run on: ' +
             'multi-cloud, containers, CI/CD, networking and operations, backed by 11+ years in production environments.'
     },
 
@@ -55,6 +56,7 @@ const PROFILE_DATA = {
             "mentoring. I also build websites and use AI tools such as Claude Code and GitHub Copilot in my daily work."
         ],
         highlights: [
+            'Cost Optimisation',
             'Multi-Cloud Architecture',
             'Security SPOC',
             'ISO 27001',
@@ -64,6 +66,17 @@ const PROFILE_DATA = {
         awards: [
             'ACE Performance of the Year 2025',
             'Brainiac Idean 2021'
+        ]
+    },
+
+    // ---- Signature strength (featured panel above About) ----------
+    specialty: {
+        label: 'Core strength',
+        title: 'Cost-optimised, scalable infrastructure with zero compromise on performance',
+        points: [
+            { title: 'Cost optimised', text: 'Cloud and on-premises environments designed so that spend matches real demand.' },
+            { title: 'Scalable', text: 'Auto-scaling, containers and load balancing that grow and shrink with the workload.' },
+            { title: 'Performance first', text: 'Monitoring and tuning, so that savings never come at the expense of speed or availability.' }
         ]
     },
 
