@@ -20,16 +20,16 @@ const PROFILE_DATA = {
         title: 'AI Infrastructure & Operations Engineer | Cloud / DevOps Engineer',
         // The two roles, shown separately in the website hero.
         headline: ['AI Infrastructure & Operations Engineer', 'Cloud / DevOps Engineer'],
-        yearsExperience: 9,
+        yearsExperience: 11,
         availability: 'Open to opportunities',
         // Short professional summary — used at the top of resumes.
-        summary: 'AI Infrastructure & Operations and Cloud / DevOps Engineer with 9 years of experience building ' +
+        summary: 'AI Infrastructure & Operations and Cloud / DevOps Engineer with 11+ years of experience building ' +
             'resilient multi-cloud and virtualised infrastructure. NVIDIA-Certified Associate in AI Infrastructure ' +
             'and Operations (NCA-AIIO) and Cisco CCNA. Specialised in CI/CD automation, containerisation, ' +
             'cloud security and cost optimisation, with a track record of leading teams and acting as security SPOC.',
         // Longer hero blurb shown on the website home section.
         heroDescription: 'I design, automate and secure the infrastructure that modern applications and AI workloads run on: ' +
-            'multi-cloud, containers, CI/CD, networking and operations, backed by 9 years in production environments.'
+            'multi-cloud, containers, CI/CD, networking and operations, backed by 11+ years in production environments.'
     },
 
     // ---- Contact --------------------------------------------------
@@ -69,7 +69,7 @@ const PROFILE_DATA = {
 
     // ---- Headline figures (website hero strip) --------------------
     stats: [
-        { value: '9+', label: 'Years in IT infrastructure' },
+        { value: '11+', label: 'Years in IT infrastructure' },
         { value: '200+', label: 'Instances migrated' },
         { value: '300+', label: 'Mailboxes migrated' },
         { value: '2', label: 'Company awards' }
